@@ -1,0 +1,99 @@
+{
+  "head_to_head": {
+    "El Clasico": {
+      "teams": ["Real Madrid", "Barcelona"],
+      "description": "国家德比",
+      "notable_matches": [
+        "2010-11: 莫里诺式5-0血洗",
+        "2017: 皇马客场3-2逆转，梅西补时绝杀被吹",
+        "2024: 伯纳乌4-1大胜"
+      ],
+      "stats": {
+        "total_meetings": "250+场",
+        "real_madrid_wins": "~100",
+        "barcelona_wins": "~100",
+        "draws": "~50"
+      }
+    },
+    "Manchester Derby": {
+      "teams": ["Manchester City", "Manchester United"],
+      "description": "曼彻斯特德比",
+      "notable_matches": [
+        "2011-12: 6-1曼城狂胜，弗格森颤抖的手",
+        "2017-18: 曼城客场3-2绝杀"
+      ],
+      "stats": {
+        "city_dominance_era": "2012年后曼城占据上风"
+      }
+    },
+    "North London Derby": {
+      "teams": ["Arsenal", "Tottenham"],
+      "description": "北伦敦德比",
+      "notable_matches": [
+        "2004-11: 5-4阿森纳大胜",
+        "2022-23: 阿森纳客场让三追三3-3"
+      ],
+      "stats": {
+        "arsenal_advantage": "历史战绩占优"
+      }
+    }
+  },
+  "individual_records": {
+    "most_champions_league_goals": {
+      "player": "Cristiano Ronaldo",
+      "goals": 140
+    },
+    "most_champions_league_assists": {
+      "player": "Cristiano Ronaldo / Messi",
+      "assists": 40+
+    },
+    "most_world_cup_goals": {
+      "player": "Miroslav Klose",
+      "goals": 16
+    },
+    "longest_unbeaten_run": {
+      "team": "AC Milan (1991-1993)",
+      "games": 58
+    }
+  },
+  "fun_facts": {
+    "brazil_vs_bald": {
+      "title": "阻止巴西的都是秃子",
+      "description": "1994-2014年20年间，击败巴西的球队关键人物都是秃子",
+      "examples": [
+        "1998: 齐达内（秃子）进两球",
+        "2006: 亨利（秃子）终结",
+        "2010: 斯内德（秃子）"
+      ]
+    },
+    "adidas_vs_nike": {
+      "title": "阿迪all in",
+      "description": "2014世界杯阿迪达斯赞助球队全部进入4强",
+      "details": "德国、阿根廷、巴西、荷兰（荷兰是Nike但阿迪系球员多）"
+    },
+    "messi_running_distance": {
+      "title": "梅西跑动距离",
+      "description": "梅西以跑动距离少著称",
+      "data": {
+        "2010_World_Cup": "7800-8800米",
+        "club_average": "8200米",
+        "2014_vs_Switzerland": "10702米（生涯最高）"
+      }
+    }
+  },
+  "sponsor_rivalries": {
+    "adidas_vs_nike": {
+      "description": "两大运动品牌在足球界的对抗",
+      "world_cup_2014": "阿迪达斯all in，Nike赞助的葡萄牙、巴西早早出局",
+      "funny_moments": [
+        "格策穿NikeT恤出席拜仁新闻发布会",
+        "赛后采访遮挡非赞助商logo"
+      ]
+    },
+    "clear_shampoo_club": {
+      "name": "清扬联盟",
+      "members": ["C罗", "内马尔", "詹姆斯·罗德里格斯", "卡纳瓦罗"],
+      "description": "清扬洗发水代言人都是发际线危险或已秃的球星"
+    }
+  }
+}

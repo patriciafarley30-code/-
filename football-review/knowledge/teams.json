@@ -1,0 +1,270 @@
+{
+  "teams": {
+    "Manchester City": {
+      "full_name": "曼彻斯特城足球俱乐部",
+      "league": "Premier League",
+      "sponsor": {
+        "main": "Nike",
+        "shirt": "Etihad Airways"
+      },
+      "rivals": ["Manchester United", "Liverpool", "Arsenal"],
+      "manager": "Pep Guardiola",
+      "stadium": "Etihad Stadium",
+      "history": "成立于1880年，阿布扎比财团入主后崛起，英超新霸主",
+      "style": "传控足球，高位逼抢",
+      "key_players": ["Kevin De Bruyne", "Erling Haaland", "Rodri"],
+      "trivia": [
+        "老板是阿联酋副总统",
+        "曾被欧足联罚款并禁赛（后撤销）",
+        "瓜迪奥拉年薪最高"
+      ]
+    },
+    "Arsenal": {
+      "full_name": "阿森纳足球俱乐部",
+      "league": "Premier League",
+      "sponsor": {
+        "main": "Adidas",
+        "shirt": "Fly Emirates"
+      },
+      "rivals": ["Tottenham", "Manchester United", "Chelsea"],
+      "manager": "Mikel Arteta",
+      "stadium": "Emirates Stadium",
+      "history": "成立于1886年，温格时期打造华丽足球",
+      "style": "传控、快速配合",
+      "key_players": ["Bukayo Saka", "Martin Odegaard", "Declan Rice"],
+      "trivia": [
+        "主场酋长球场让球队背负债务多年",
+        "温格22年无冠梗",
+        "大巴梗（只会打大巴）"
+      ]
+    },
+    "Liverpool": {
+      "full_name": "利物浦足球俱乐部",
+      "league": "Premier League",
+      "sponsor": {
+        "main": "Nike",
+        "shirt": "Standard Chartered"
+      },
+      "rivals": ["Manchester United", "Everton", "Manchester City"],
+      "manager": "Jurgen Klopp (已离开)",
+      "stadium": "Anfield",
+      "history": "成立于1892年，英超传统豪门，欧洲之王",
+      "style": "重金属足球，快速反击",
+      "key_players": ["Mohamed Salah", "Virgil van Dijk", "Alisson"],
+      "trivia": [
+        "歌颂：你永远不会独行",
+        "30年才等来英超冠军",
+        "杰拉德滑倒梗"
+      ]
+    },
+    "Manchester United": {
+      "full_name": "曼彻斯特联足球俱乐部",
+      "league": "Premier League",
+      "sponsor": {
+        "main": "Adidas",
+        "shirt": "TeamViewer"
+      },
+      "rivals": ["Liverpool", "Manchester City", "Leeds United"],
+      "manager": "Erik ten Hag",
+      "stadium": "Old Trafford",
+      "history": "成立于1878年，弗格森时期英超霸主",
+      "style": "快速反击，边路进攻",
+      "key_players": ["Bruno Fernandes", "Marcus Rashford", "Casemiro"],
+      "trivia": [
+        "弗格森退休后陷入混乱",
+        "球衣赞助商频繁更换",
+        "贾西姆王子收购风波"
+      ]
+    },
+    "Chelsea": {
+      "full_name": "切尔西足球俱乐部",
+      "league": "Premier League",
+      "sponsor": {
+        "main": "Nike",
+        "shirt": "Infinite Athlete"
+      },
+      "rivals": ["Tottenham", "Arsenal", "West Ham"],
+      "manager": "Mauricio Pochettino",
+      "stadium": "Stamford Bridge",
+      "history": "成立于1905年，阿布时期崛起",
+      "style": "硬朗防守，快速反击",
+      "key_players": ["Enzo Fernandez", "Cole Palmer", "Reece James"],
+      "trivia": [
+        "阿布时代花销巨大",
+        "伯利入主后变成篮球经理模式",
+        "经常换教练"
+      ]
+    },
+    "Tottenham": {
+      "full_name": "托特纳姆热刺足球俱乐部",
+      "league": "Premier League",
+      "sponsor": {
+        "main": "Nike",
+        "shirt": "AIA"
+      },
+      "rivals": ["Arsenal", "Chelsea", "West Ham"],
+      "manager": "Ange Postecoglou",
+      "stadium": "Tottenham Hotspur Stadium",
+      "history": "成立于1882年，伦敦北部球队，无冠梗",
+      "style": "开放式攻势足球",
+      "key_players": ["Son Heung-min", "James Maddison", "Pedro Porro"],
+      "trivia": [
+        "著名梗：热刺是无冠球队",
+        "孙兴愍是亚洲之光",
+        "列维是抠门老板"
+      ]
+    },
+    "Real Madrid": {
+      "full_name": "皇家马德里足球俱乐部",
+      "league": "La Liga",
+      "sponsor": {
+        "main": "Adidas",
+        "shirt": "Fly Emirates"
+      },
+      "rivals": ["Barcelona", "Atletico Madrid"],
+      "manager": "Carlo Ancelotti",
+      "stadium": "Santiago Bernabeu",
+      "history": "成立于1902年，欧冠之王，20世纪最佳俱乐部",
+      "style": "快速反击，巨星政策",
+      "key_players": ["Jude Bellingham", "Vinicius Junior", "Rodrygo"],
+      "trivia": [
+        "欧冠15冠",
+        "弗洛伦蒂诺的巨星政策",
+        "经常在逆转中获胜"
+      ]
+    },
+    "Barcelona": {
+      "full_name": "巴塞罗那足球俱乐部",
+      "league": "La Liga",
+      "sponsor": {
+        "main": "Nike",
+        "shirt": "Spotify"
+      },
+      "rivals": ["Real Madrid", "Atletico Madrid"],
+      "manager": "Xavi Hernandez",
+      "stadium": "Spotify Camp Nou",
+      "history": "成立于1899年，克鲁伊夫/瓜迪奥拉打造传控王朝",
+      "style": "tiki-taka传控",
+      "key_players": ["Pedri", "Gavi", "Robert Lewandowski"],
+      "trivia": [
+        "梅西的俱乐部",
+        "财政危机",
+        "拉玛西亚青训营"
+      ]
+    },
+    "Bayern Munich": {
+      "full_name": "拜仁慕尼黑足球俱乐部",
+      "league": "Bundesliga",
+      "sponsor": {
+        "main": "Adidas",
+        "shirt": "Deutsche Telekom"
+      },
+      "rivals": ["Borussia Dortmund", "FC Augsburg"],
+      "manager": "Thomas Tuchel",
+      "stadium": "Allianz Arena",
+      "history": "成立于1900年，德甲班霸",
+      "style": "高压逼抢，快速传导",
+      "key_players": ["Harry Kane", "Jamal Musiala", "Leroy Sane"],
+      "trivia": [
+        "连续11年德甲冠军",
+        "阿迪达斯拥有俱乐部9.1%股份",
+        "总是挖走多特蒙德球星"
+      ]
+    },
+    "Borussia Dortmund": {
+      "full_name": "多特蒙德足球俱乐部",
+      "league": "Bundesliga",
+      "sponsor": {
+        "main": "Puma",
+        "shirt": "1&1"
+      },
+      "rivals": ["Bayern Munich", "Schalke 04"],
+      "manager": "Edin Terzic",
+      "stadium": "Signal Iduna Park",
+      "history": "成立于1909年，拜仁的最大对手",
+      "style": "快速反击，青春风暴",
+      "key_players": ["Marco Reus", "Jude Bellingham (已离开)", "Emre Can"],
+      "trivia": [
+        "威斯特法伦球场氛围最好",
+        "总是被拜仁挖角",
+        "黄色墙壁"
+      ]
+    },
+    "PSG": {
+      "full_name": "巴黎圣日耳曼足球俱乐部",
+      "league": "Ligue 1",
+      "sponsor": {
+        "main": "Jordan",
+        "shirt": "Qatar Airways"
+      },
+      "rivals": ["Marseille", "Monaco", "Lyon"],
+      "manager": "Luis Enrique",
+      "stadium": "Parc des Princes",
+      "history": "成立于1970年，卡塔尔财团入主后崛起",
+      "style": "巨星政策+实用主义",
+      "key_players": ["Kylian Mbappe (已离开)", "Ousmane Dembele", "Marco Asensio"],
+      "trivia": [
+        "由卡塔尔体育投资公司拥有",
+        "花钱最多欧冠成绩最差",
+        "更衣室内讧传闻多"
+      ]
+    },
+    "Inter Milan": {
+      "full_name": "国际米兰足球俱乐部",
+      "league": "Serie A",
+      "sponsor": {
+        "main": "Nike",
+        "shirt": "Paramount+"
+      },
+      "rivals": ["AC Milan", "Juventus"],
+      "manager": "Simone Inzaghi",
+      "stadium": "San Siro",
+      "history": "成立于1908年，意大利豪门",
+      "style": "三后卫体系，防守反击",
+      "key_players": ["Lautaro Martinez", "Nicolo Barella", "Hakan Calhanoglu"],
+      "trivia": [
+        "和AC米兰共用主场",
+        "苏宁收购后财政困难",
+        "三冠王（2010）"
+      ]
+    },
+    "AC Milan": {
+      "full_name": "AC米兰足球俱乐部",
+      "league": "Serie A",
+      "sponsor": {
+        "main": "Puma",
+        "shirt": "Crypto.com"
+      },
+      "rivals": ["Inter Milan", "Juventus"],
+      "manager": "Stefano Pioli",
+      "stadium": "San Siro",
+      "history": "成立于1899年，贝卢斯科尼时期辉煌",
+      "style": "4-3-3/4-2-3-1，攻守平衡",
+      "key_players": ["Rafael Leao", "Theo Hernandez", "Mike Maignan"],
+      "trivia": [
+        "红黑军团",
+        "贝卢斯科尼卖掉后陷入低谷",
+        "近年复兴中"
+      ]
+    },
+    "Juventus": {
+      "full_name": "尤文图斯足球俱乐部",
+      "league": "Serie A",
+      "sponsor": {
+        "main": "Adidas",
+        "shirt": "Jeep"
+      },
+      "rivals": ["Inter Milan", "AC Milan", "Torino"],
+      "manager": "Massimiliano Allegri",
+      "stadium": "Allianz Stadium",
+      "history": "成立于1897年，意甲老妇人",
+      "style": "防守反击，实用主义",
+      "key_players": ["Dusan Vlahovic", "Federico Chiesa", "Manuel Locatelli"],
+      "trivia": [
+        "连续9年意甲冠军",
+        "电话门降级",
+        "C罗效力期间"
+      ]
+    }
+  }
+}

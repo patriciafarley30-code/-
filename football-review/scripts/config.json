@@ -1,0 +1,488 @@
+{
+  "sources": {
+    "chinese": {
+      "dongqiudi": {
+        "name": "懂球帝",
+        "base_url": "https://www.dongqiudi.com",
+        "match_url": "https://www.dongqiudi.com/match",
+        "review_url": "https://www.dongqiudi.com/article"
+      },
+      "hupu": {
+        "name": "虎扑足球",
+        "base_url": "https://soccer.hupu.com",
+        "match_url": "https://soccer.hupu.com"
+      },
+      "sina": {
+        "name": "新浪体育",
+        "base_url": "https://sports.sina.com.cn"
+      },
+      "zhibo8": {
+        "name": "直播吧",
+        "base_url": "https://www.zhibo8.cc"
+      },
+      "dongqiudi_app": {
+        "name": "懂球帝APP",
+        "base_url": "https://app.dongqiudi.com"
+      },
+      "hupu_zhibo": {
+        "name": "虎扑直播",
+        "base_url": "https://cba.hupu.com"
+      },
+      "qq_sports": {
+        "name": "腾讯体育",
+        "base_url": "https://sports.qq.com"
+      },
+      "163_sports": {
+        "name": "网易体育",
+        "base_url": "https://sports.163.com"
+      },
+      "hao球": {
+        "name": "好球",
+        "base_url": "https://www.haoqiu.com"
+      },
+      "zqtx": {
+        "name": "足球头条",
+        "base_url": "https://www.zqtx.com"
+      },
+      "titan": {
+        "name": "钛合足球",
+        "base_url": "https://www.titan24.com"
+      },
+      "zhihu": {
+        "name": "知乎足球话题",
+        "base_url": "https://www.zhihu.com/topic/19550901/hot"
+      },
+      "baidu_tieba": {
+        "name": "百度足球贴吧",
+        "base_url": "https://tieba.baidu.com/f?kw=足球"
+      },
+      "bili_sports": {
+        "name": "哔哩哔哩体育",
+        "base_url": "https://www.bilibili.com/v/sports"
+      },
+      "douyin_sports": {
+        "name": "抖音足球",
+        "base_url": "https://www.douyin.com"
+      },
+      "kuaishou_sports": {
+        "name": "快手足球",
+        "base_url": "https://www.kuaishou.com"
+      },
+      "weibo_sports": {
+        "name": "微博足球",
+        "base_url": "https://huati.weibo.com"
+      },
+      "fanqiu": {
+        "name": "帆球足球",
+        "base_url": "https://www.fanqiu.com"
+      }
+    },
+    "english": {
+      "espn": {
+        "name": "ESPN",
+        "base_url": "https://www.espn.com/soccer",
+        "match_url": "https://www.espn.com/soccer/match"
+      },
+      "bbc": {
+        "name": "BBC Sport",
+        "base_url": "https://www.bbc.com/sport/football"
+      },
+      "goal": {
+        "name": "Goal.com",
+        "base_url": "https://www.goal.com"
+      },
+      "whoscored": {
+        "name": "WhoScored",
+        "base_url": "https://www.whoscored.com",
+        "stats_url": "https://www.whoscored.com"
+      },
+      "transfermarkt": {
+        "name": "Transfermarkt",
+        "base_url": "https://www.transfermarkt.com",
+        "player_url": "https://www.transfermarkt.com/players"
+      },
+      "fotmob": {
+        "name": "FotMob",
+        "base_url": "https://www.fotmob.com"
+      },
+      "sofascore": {
+        "name": "SofaScore",
+        "base_url": "https://www.sofascore.com"
+      },
+      "theathletic": {
+        "name": "The Athletic",
+        "base_url": "https://theathletic.com/football"
+      },
+      "guardian": {
+        "name": "The Guardian",
+        "base_url": "https://www.theguardian.com/football"
+      },
+      "skysports": {
+        "name": "Sky Sports",
+        "base_url": "https://www.skysports.com/football"
+      },
+      "opta": {
+        "name": "Opta Analyst",
+        "base_url": "https://www.optasports.com"
+      },
+      "squawka": {
+        "name": "Squawka",
+        "base_url": "https://www.squawka.com"
+      },
+      "90min": {
+        "name": "90min",
+        "base_url": "https://www.90min.com"
+      },
+      "marca": {
+        "name": "MARCA (西班牙)",
+        "base_url": "https://www.marca.com/en/football"
+      },
+      "as": {
+        "name": "AS (西班牙)",
+        "base_url": "https://en.as.com"
+      },
+      "gazzetta": {
+        "name": "La Gazzetta dello Sport (意大利)",
+        "base_url": "https://www.gazzetta.it"
+      },
+      "kicker": {
+        "name": "Kicker (德国)",
+        "base_url": "https://www.kicker.de"
+      },
+      "l_equipe": {
+        "name": "L'Equipe (法国)",
+        "base_url": "https://www.lequipe.fr/Football"
+      },
+      "football_london": {
+        "name": "Football London",
+        "base_url": "https://www.football.london"
+      },
+      "english_home": {
+        "name": "The English Home",
+        "base_url": "https://theenglishhome.com"
+      },
+      "planet_football": {
+        "name": "Planet Football",
+        "base_url": "https://www.planetfootball.com"
+      },
+      "fourfourtwo": {
+        "name": "FourFourTwo",
+        "base_url": "https://www.fourfourtwo.com"
+      },
+      "world_soccer_talk": {
+        "name": "World Soccer Talk",
+        "base_url": "https://www.worldsoccertalk.com"
+      },
+      "copa90": {
+        "name": "COPA90",
+        "base_url": "https://www.copa90.com"
+      },
+      "sportbible": {
+        "name": "SPORTbible",
+        "base_url": "https://www.sportbible.com"
+      },
+      "mirror_football": {
+        "name": "Mirror Football",
+        "base_url": "https://www.mirror.co.uk/sport/football"
+      },
+      "telegraph_football": {
+        "name": "Telegraph Football",
+        "base_url": "https://www.telegraph.co.uk/football"
+      },
+      "times_sport": {
+        "name": "The Times Sport",
+        "base_url": "https://www.thetimes.co.uk/sport/football"
+      }
+    },
+    "stats": {
+      "fbref": {
+        "name": "FBref",
+        "base_url": "https://fbref.com"
+      },
+      "infogol": {
+        "name": "Infogol",
+        "base_url": "https://www.infogol.net"
+      },
+      "understat": {
+        "name": "Understat",
+        "base_url": "https://understat.com"
+      },
+      "wyscout": {
+        "name": "Wyscout",
+        "base_url": "https://wyscout.com"
+      },
+      "statsbomb": {
+        "name": "StatsBomb",
+        "base_url": "https://statsbomb.com"
+      },
+      "statsperform": {
+        "name": "Stats Perform (Opta)",
+        "base_url": "https://www.statsperform.com"
+      },
+      "insight_pro_data": {
+        "name": "Insight PRO Data",
+        "base_url": "https://insightprodata.com"
+      },
+      " sofascore_api": {
+        "name": "SofaScore API",
+        "base_url": "https://api.sofascore.com"
+      },
+      "analyst_football": {
+        "name": "Analyst Football",
+        "base_url": "https://www.analystfootball.com"
+      },
+      " Football Radar": {
+        "name": "21st Club (Football Radar)",
+        "base_url": "https://www.21stclub.com"
+      },
+      "skillcorner": {
+        "name": "SkillCorner",
+        "base_url": "https://skillcorner.com"
+      },
+      " sci sports": {
+        "name": "SciSports",
+        "base_url": "https://scisports.com"
+      },
+      "ai_markets": {
+        "name": "AI Sports Markets",
+        "base_url": "https://www.aimarkets.com"
+      },
+      "analytics_fc": {
+        "name": "Analytics FC",
+        "base_url": "https://www.analyticsfc.com"
+      }
+    },
+    "social": {
+      "reddit_soccer": {
+        "name": "Reddit r/soccer",
+        "base_url": "https://www.reddit.com/r/soccer"
+      },
+      "reddit_football": {
+        "name": "Reddit r/football",
+        "base_url": "https://www.reddit.com/r/football"
+      },
+      "reddit_soccerbetting": {
+        "name": "Reddit r/SoccerBetting",
+        "base_url": "https://www.reddit.com/r/SoccerBetting"
+      },
+      "bigsoccer": {
+        "name": "BigSoccer Forum",
+        "base_url": "https://www.bigsoccer.com"
+      },
+      "footballforums": {
+        "name": "Football Forums",
+        "base_url": "https://www.footballforums.net"
+      },
+      "xtratime": {
+        "name": "Xtratime Community",
+        "base_url": "https://www.xtratime.org"
+      },
+      "twitter_betting": {
+        "name": "Twitter Betting Odds",
+        "base_url": "https://twitter.com"
+      },
+      "instagram_official": {
+        "name": "Instagram Clubs/Players",
+        "base_url": "https://www.instagram.com"
+      },
+      "tiktok_football": {
+        "name": "TikTok Football",
+        "base_url": "https://www.tiktok.com"
+      },
+      "discord_football": {
+        "name": "Discord Football Servers",
+        "base_url": "https://discord.com"
+      }
+    },
+    "video": {
+      "youtube": {
+        "name": "YouTube Football Channels",
+        "channels": [
+          "ESPN FC",
+          "COPA90",
+          "Sky Sports Football",
+          "B/R Football",
+          "Gold Rash",
+          "AFTV (Arsenal FanTV)",
+          "The Athletic Football",
+          "Football Daily",
+          "Oh My Goal",
+          "90min",
+          "442oons",
+          "Jamie Carragher",
+          "Gary Lineker",
+          "Match of the Day",
+          "UEFA TV",
+          " Premier League",
+          "LaLiga",
+          "Bundesliga",
+          "Serie A",
+          "Ligue 1"
+        ]
+      }
+    },
+    "podcasts": {
+      "english": [
+        "The Totally Football Show",
+        "The Guardian Football Weekly",
+        "Football Ramble",
+        "The Athletic Football Podcast",
+        "BBC 5 Live Football Daily",
+        "The Second Captains Podcast",
+        "The Totally Football League Show",
+        "Phil Hay Show",
+        "The Square Ball",
+        "Spanish Football Podcast",
+        "Aufstieg (German Football)",
+        "Italian Football Podcast",
+        "French Football Weekly"
+      ],
+      "chinese": [
+        "懂球帝广播",
+        "西甲之声",
+        "英超精华",
+        "虎扑足球",
+        "足球哔哔哔",
+        "体坛足球"
+      ]
+    },
+    "tactical": {
+      "spielverlagerung": {
+        "name": "Spielverlagerung (战术分析)",
+        "base_url": "https://spielverlagerung.com"
+      },
+      "breakingthelines": {
+        "name": "Breaking the Lines",
+        "base_url": "https://breakingthelines.com"
+      },
+      "analytics_fc": {
+        "name": "Analytics FC",
+        "base_url": "https://www.analyticsfc.com"
+      },
+      "pressing_stats": {
+        "name": "Pressing Stats",
+        "base_url": "https://pressingstats.com"
+      },
+      "pass_mobility": {
+        "name": "Pass Mobility",
+        "base_url": "https://passmobility.com"
+      },
+      " fm_base": {
+        "name": "FM Base Tactics",
+        "base_url": "https://www.fmbase.com"
+      },
+      " football_manager": {
+        "name": "Football Manager Tactics",
+        "base_url": "https://community.sigames.com"
+      }
+    },
+    "clubs": {
+      "manchester_united": {
+        "name": "Manchester United",
+        "subreddit": "https://www.reddit.com/r/reddevils",
+        "forum": "https://www.redcafe.net"
+      },
+      "liverpool": {
+        "name": "Liverpool",
+        "subreddit": "https://www.reddit.com/r/LiverpoolFC",
+        "forum": "https://www.rawk.com"
+      },
+      "arsenal": {
+        "name": "Arsenal",
+        "subreddit": "https://www.reddit.com/r/Gunners",
+        "forum": "https://www.arsenalmania.com"
+      },
+      "chelsea": {
+        "name": "Chelsea",
+        "subreddit": "https://www.reddit.com/r/chelseafc",
+        "forum": "https://www.cfcnet.com"
+      },
+      "manchester_city": {
+        "name": "Manchester City",
+        "subreddit": "https://www.reddit.com/r/mancity",
+        "forum": "https://www.bluemoon-mcfc.co.uk"
+      },
+      "tottenham": {
+        "name": "Tottenham",
+        "subreddit": "https://www.reddit.com/r/coys",
+        "forum": "https://www.spurs-community.co.uk"
+      },
+      "barcelona": {
+        "name": "Barcelona",
+        "subreddit": "https://www.reddit.com/r/Barca",
+        "forum": "https://www.sportyou.com"
+      },
+      "real_madrid": {
+        "name": "Real Madrid",
+        "subreddit": "https://www.reddit.com/r/RealMadrid",
+        "forum": "https://www.managingmadrid.com"
+      },
+      "bayern_munich": {
+        "name": "Bayern Munich",
+        "subreddit": "https://www.reddit.com/r/FCBayernMunich",
+        "forum": "https://www.fcbayern.com"
+      }
+    },
+    "transfer_news": {
+      "fabrizio_romano": {
+        "name": "Fabrizio Romano",
+        "twitter": "https://twitter.com/FabrizioRomano",
+        "specialty": "Official transfer news"
+      },
+      "david_ornstein": {
+        "name": "David Ornstein",
+        "twitter": "https://twitter.com/David_Ornstein",
+        "specialty": "Arsenal and Premier League transfers"
+      },
+      "di Marzio": {
+        "name": "Gianluca Di Marzio",
+        "base_url": "https://www.dimarzio.com",
+        "specialty": "Italian transfers"
+      },
+      "the_athletic_transfer": {
+        "name": "The Athletic Transfer Hub",
+        "base_url": "https://theathletic.com/football/transfers"
+      },
+      "transfermarkt_live": {
+        "name": "Transfermarkt Live Blog",
+        "base_url": "https://www.transfermarkt.com/live-blog"
+      },
+      "goal_transfers": {
+        "name": "Goal Transfer Talk",
+        "base_url": "https://www.goal.com/transfers"
+      },
+      "bbc_transfer": {
+        "name": "BBC Transfer Gossip",
+        "base_url": "https://www.bbc.com/sport/football/transfers"
+      },
+      "skysports_transfers": {
+        "name": "Sky Sports Transfer Centre",
+        "base_url": "https://www.skysports.com/football/transfers"
+      }
+    }
+  },
+  "leagues": {
+    "focus": [
+      "Premier League",
+      "La Liga",
+      "Bundesliga",
+      "Serie A",
+      "Ligue 1",
+      "Champions League",
+      "Europa League"
+    ]
+  },
+  "schedule": {
+    "run_time": "02:00",
+    "timezone": "Asia/Shanghai",
+    "frequency": "daily"
+  },
+  "output": {
+    "knowledge_base": "knowledge/",
+    "log_file": "scripts/learn.log"
+  },
+  "translation": {
+    "auto_translate": true,
+    "target_language": "zh-CN"
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "players": {
+    "Lionel Messi": {
+      "name": "里奥·梅西",
+      "nickname": ["莱奥", "小跳蚤", "GOAT"],
+      "team": "Inter Miami",
+      "position": "前锋",
+      "sponsor": "Adidas",
+      "trivia": [
+        "2008年瓜迪奥拉把他从边锋改造成影锋",
+        "2010世界杯跑动距离仅7800-8800米，常被诟病懒",
+        "2014年对瑞士比赛跑动10702米，生涯最高",
+        "代言海飞丝洗发水（和卡西、乔哈特一起）"
+      ],
+      "career_highlights": [
+        "8次金球奖得主",
+        "巴萨历史最佳射手",
+        "阿根廷世界杯冠军"
+      ],
+      "fun_facts": [
+        "小时候被诊断生长激素缺乏症",
+        "第一次国家队比赛就被召回家"
+      ]
+    },
+    "Cristiano Ronaldo": {
+      "name": "克里斯蒂亚诺·罗纳尔多",
+      "nickname": ["C罗", "CR7", "票哥", "罗总裁"],
+      "team": "Al Nassr",
+      "position": "前锋",
+      "sponsor": "Nike",
+      "trivia": [
+        "每年定期献血两次，骨髓捐赠登记者",
+        "不纹身，因为纹身有交叉感染风险会影响献血",
+        "第一个在Facebook拥有千万粉丝的非美国人",
+        "清扬洗发水代言人"
+      ],
+      "career_highlights": [
+        "5次金球奖得主",
+        "欧冠历史最佳射手",
+        "葡萄牙国家队历史最佳射手"
+      ],
+      "fun_facts": [
+        "儿子名叫迷你罗（Cristiano Jr）",
+        "曾为受脑部手术儿童剃出相同疤痕发型（辟谣）"
+      ]
+    },
+    "Robert Lewandowski": {
+      "name": "罗伯特·莱万多夫斯基",
+      "nickname": ["莱万", "骆驼", "世一锋"],
+      "team": "Barcelona",
+      "position": "前锋",
+      "sponsor": "Nike",
+      "trivia": [
+        "9分钟进5球（德甲纪录）",
+        "妻子是空手道世界冠军",
+        "拥有体育管理学位",
+        "每天做瑜伽和冥想"
+      ],
+      "career_highlights": [
+        "德甲历史最佳射手",
+        "拜仁历史最佳外援射手"
+      ],
+      "fun_facts": []
+    },
+    "Erling Haaland": {
+      "name": "埃尔林·哈兰德",
+      "nickname": ["魔人", "布欧", "哈宝"],
+      "team": "Manchester City",
+      "position": "前锋",
+      "sponsor": "Nike",
+      "trivia": [
+        "父亲曾是曼城球员",
+        "小时候主攻手球",
+        "用冷疗舱恢复",
+        "睡觉时穿特殊袜子"
+      ],
+      "career_highlights": [
+        "英超单赛季进球纪录",
+        "欧冠帽子戏法最年轻球员"
+      ],
+      "fun_facts": [
+        "在mozart（莫扎特）出生地萨尔茨堡成名"
+      ]
+    },
+    "Kevin De Bruyne": {
+      "name": "凯文·德布劳内",
+      "nickname": ["丁丁", "KDB", "丁丁罗"],
+      "team": "Manchester City",
+      "position": "中场",
+      "sponsor": "Nike",
+      "trivia": [
+        "比利时漫画人物丁丁是其昵称来源",
+        "曾因不打麻将而被切尔西出售（梗）",
+        "妻子是排球运动员"
+      ],
+      "career_highlights": [
+        "英超助攻王",
+        "比利时黄金一代核心"
+      ],
+      "fun_facts": []
+    },
+    "Virgil van Dijk": {
+      "name": "维吉尔·范戴克",
+      "nickname": ["范戴克", "卡队", "VVD"],
+      "team": "Liverpool",
+      "position": "中后卫",
+      "sponsor": "Nike",
+      "trivia": [
+        "曾是洗碗工",
+        "荷兰语'Van Dijk'谐音'一米卡队'（发际线）"
+      ],
+      "career_highlights": [
+        "史上最贵后卫",
+        "利物浦欧冠冠军队长"
+      ],
+      "fun_facts": []
+    },
+    "Kylian Mbappe": {
+      "name": "基利安·姆巴佩",
+      "nickname": ["神龟", "忍者神龟", "姆总监"],
+      "team": "Real Madrid",
+      "position": "前锋",
+      "sponsor": "Nike",
+      "trivia": [
+        "小时候崇拜C罗和齐达内",
+        "名字来自非洲某部落领袖",
+        "曾是皇马球童"
+      ],
+      "career_highlights": [
+        "世界杯决赛帽子戏法",
+        "法国历史上最年轻进球者"
+      ],
+      "fun_facts": [
+        "Qatar世界杯上说过'bonjour'后被PS成梗"
+      ]
+    },
+    "Zlatan Ibrahimovic": {
+      "name": "兹拉坦·伊布拉西莫维奇",
+      "nickname": ["大奉先", "伊布", "上帝"],
+      "team": "Retired",
+      "position": "前锋",
+      "sponsor": "Nike",
+      "trivia": [
+        "语录之王：'没有兹拉坦，兹拉坦就是兹拉坦'",
+        "跆拳道黑带",
+        "买过一半法拉利"
+      ],
+      "career_highlights": [
+        "效力过尤文、国米、巴萨、米兰、巴黎、曼联",
+        "4国联赛冠军"
+      ],
+      "fun_facts": []
+    },
+    "Neymar": {
+      "name": "内马尔",
+      "nickname": ["内少", "马儿", "彩虹侠"],
+      "team": "Al Hilal",
+      "position": "前锋",
+      "sponsor": "Puma",
+      "trivia": [
+        "清扬洗发水代言人",
+        "父亲曾是他的经纪人",
+        "小时候和梅西C罗合影"
+      ],
+      "career_highlights": [
+        "巴萨MSN组合成员",
+        "巴黎圣日耳曼历史最佳射手"
+      ],
+      "fun_facts": []
+    },
+    "Luka Modric": {
+      "name": "卢卡·莫德里奇",
+      "nickname": ["魔笛", "矮脚虎"],
+      "team": "Real Madrid",
+      "position": "中场",
+      "sponsor": "Nike",
+      "trivia": [
+        "童年经历战争",
+        "曾是难民",
+        "绰号来自米卢斯·福尔曼电影《莫扎特传》"
+      ],
+      "career_highlights": [
+        "金球奖得主",
+        "皇马欧冠三连冠核心"
+      ],
+      "fun_facts": []
+    },
+    "Sergio Ramos": {
+      "name": "塞尔吉奥·拉莫斯",
+      "nickname": ["水爷", "队霸", "狼哥"],
+      "team": "Sevilla",
+      "position": "中后卫",
+      "sponsor": "Nike",
+      "trivia": [
+        "纹身：'狼'字（左耳后）",
+        "职业生涯吃152黄19红",
+        "拖延时间大师"
+      ],
+      "career_highlights": [
+        "皇马传奇队长",
+        "西班牙黄金一代成员"
+      ],
+      "fun_facts": [
+        "左青龙右白虎耳朵后面还有个狼字"
+      ]
+    },
+    "Manuel Neuer": {
+      "name": "曼努埃尔·诺伊尔",
+      "nickname": ["小新", "诺伊尔", "门卫"],
+      "team": "Bayern Munich",
+      "position": "门将",
+      "sponsor": "Adidas",
+      "trivia": [
+        "清扬联盟成员（秃子）",
+        "门线技术改革者",
+        "2014世界杯对阿尔及利亚跑动距离惊人"
+      ],
+      "career_highlights": [
+        "世界杯冠军",
+        "拜仁传奇门将"
+      ],
+      "fun_facts": [
+        "被称为'门卫'因为出击范围大"
+      ]
+    },
+    "Thomas Muller": {
+      "name": "托马斯·穆勒",
+      "nickname": ["二娃", "穆勒", "空间阅读者"],
+      "team": "Bayern Munich",
+      "position": "前锋/中场",
+      "sponsor": "Adidas",
+      "trivia": [
+        "自称'穆勒广播电台'",
+        "庆祝动作像两根天线",
+        "7场比赛完成8个世界杯进球"
+      ],
+      "career_highlights": [
+        "世界杯进球超20个",
+        "拜仁传奇"
+      ],
+      "fun_facts": []
+    },
+    "Arjen Robben": {
+      "name": "阿尔扬·罗本",
+      "nickname": ["小飞侠", "罗本", "罗老"],
+      "team": "Retired",
+      "position": "边锋",
+      "sponsor": "Adidas",
+      "trivia": [
+        "罗单刀不进本→罗单刀必进本",
+        "左脚内切成名",
+        "清扬联盟成员"
+      ],
+      "career_highlights": [
+        "拜仁传奇",
+        "欧冠决赛进球"
+      ],
+      "fun_facts": []
+    },
+    "Harry Kane": {
+      "name": "哈里·凯恩",
+      "nickname": ["凯恩", "哈宝", " Billionaire Kane（十亿凯恩）"],
+      "team": "Bayern Munich",
+      "position": "前锋",
+      "sponsor": "Nike",
+      "trivia": [
+        "热刺历史最佳射手",
+        "从未拿过冠军（梗）",
+        "看起来像30岁其实20多岁"
+      ],
+      "career_highlights": [
+        "英格兰队长",
+        "世界杯金靴奖"
+      ],
+      "fun_facts": [
+        "开大巴梗（Billionaire Kane谐音）"
+      ]
+    },
+    "Mohamed Salah": {
+      "name": "穆罕默德·萨拉赫",
+      "nickname": ["法老", "萨拉赫", "埃及法老"],
+      "team": "Liverpool",
+      "position": "边锋",
+      "sponsor": "Adidas",
+      "trivia": [
+        "埃及民族英雄",
+        "身高不如预期（梗）",
+        "曾是切尔西弃将"
+      ],
+      "career_highlights": [
+        "英超金靴",
+        "欧冠冠军"
+      ],
+      "fun_facts": []
+    },
+    "Virgil van Dijk": {
+      "name": "维吉尔·范戴克",
+      "nickname": ["范戴克", "VVD", "卡队"],
+      "team": "Liverpool",
+      "position": "中后卫",
+      "sponsor": "Nike",
+      "trivia": [
+        "曾是洗碗工和超市理货员",
+        "25岁才登陆豪门",
+        "清扬联盟预备成员（发际线危险）"
+      ],
+      "career_highlights": [
+        "史上最贵后卫",
+        "利物浦欧冠冠军队长"
+      ],
+      "fun_facts": []
+    }
+  }
+}

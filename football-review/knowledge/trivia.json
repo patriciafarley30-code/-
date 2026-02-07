@@ -1,0 +1,661 @@
+{
+  "nicknames": {
+    "梅西": {
+      "nicknames": ["莱奥", "小跳蚤", "GOAT"],
+      "origin": "莱奥是名字，小跳蚤因童年个子小但速度快，GOAT是Greatest of All Time"
+    },
+    "C罗": {
+      "nicknames": ["票哥", "CR7", "罗总裁"],
+      "origin": "票哥谐音CR7发音（Piao Ge vs CR Seven），罗总裁因其商业帝国"
+    },
+    "德布劳内": {
+      "nicknames": ["丁丁", "KDB", "丁丁罗"],
+      "origin": "丁丁来自比利时漫画《丁丁历险记》，主角发型相似"
+    },
+    "莱万多夫斯基": {
+      "nicknames": ["莱万", "骆驼"],
+      "origin": "骆驼来自其面相和耐力"
+    },
+    "哈兰德": {
+      "nicknames": ["布欧", "魔人"],
+      "origin": "因像七龙珠中的魔人布欧"
+    },
+    "内马尔": {
+      "nicknames": ["马儿", "彩虹侠"],
+      "origin": "马儿是名字Neymar的音译简称，彩虹侠因彩虹过人技巧"
+    },
+    "拉莫斯": {
+      "nicknames": ["水爷", "狼哥"],
+      "origin": "水爷因其发际线后退像水位下降，狼哥来自耳后'狼'字纹身"
+    },
+    "诺伊尔": {
+      "nicknames": ["小新", "门卫"],
+      "origin": "小新像蜡笔小新，门卫因其出击范围大"
+    },
+    "伊布": {
+      "nicknames": ["大奉先", "上帝"],
+      "origin": "大奉先因像三国演义中吕布，上帝因其自大语录"
+    },
+    "孙兴愍": {
+      "nicknames": ["孙哥", "亚洲之光"],
+      "origin": "亚洲一哥的地位"
+    },
+    "贝尔": {
+      "nicknames": ["威尔士极速者", "大圣"],
+      "origin": "速度极快，像《西游记》中的孙悟空"
+    },
+    "苏亚雷斯": {
+      "nicknames": ["苏牙", "吸血鬼"],
+      "origin": "苏牙是名字简称，吸血鬼因咬人事件"
+    },
+    "佩佩": {
+      "nicknames": ["武僧", "武术大师"],
+      "origin": "场上动作凶狠，像武僧"
+    },
+    "布冯": {
+      "nicknames": ["秃政委", "绅士"],
+      "origin": "秃顶且举止优雅"
+    },
+    "皮尔洛": {
+      "nicknames": ["睡皮", "艺术大师"],
+      "origin": "眼神总像在睡觉，踢球优雅如艺术"
+    },
+    "卡卡": {
+      "nicknames": ["上帝之子", "小卡卡"],
+      "origin": "虔诚的基督徒，球风飘逸"
+    },
+    "鲁尼": {
+      "nicknames": ["小胖", "韦恩"],
+      "origin": "年轻时身材较胖"
+    },
+    "杰拉德": {
+      "nicknames": ["杰队", "重炮手"],
+      "origin": "利物浦队长，远射力量大"
+    },
+    "兰帕德": {
+      "nicknames": ["神灯", "胖兰"],
+      "origin": "总能在关键时刻进球"
+    },
+    "特里": {
+      "nicknames": ["特里队长", "铁血队长"],
+      "origin": "切尔西传奇队长"
+    },
+    "舍甫琴科": {
+      "nicknames": ["核弹头"],
+      "origin": "乌克兰球星，射门威力巨大"
+    },
+    "罗纳尔多": {
+      "nicknames": ["大罗", "外星人", "肥罗"],
+      "origin": "巴西传奇前锋，能力超群，后期发福"
+    },
+    "罗纳尔迪尼奥": {
+      "nicknames": ["小罗", "足球精灵"],
+      "origin": "巴西魔术师，踢球如表演"
+    },
+    "卡萨诺": {
+      "nicknames": ["巴里坏男孩"],
+      "origin": "来自巴里，性格叛逆"
+    },
+    "巴洛特利": {
+      "nicknames": ["巴神", "超级马里奥"],
+      "origin": "行为古怪，思维异于常人"
+    },
+    "贝尔巴托夫": {
+      "nicknames": ["潇洒哥"],
+      "origin": "球风懒散但技术优雅"
+    },
+    "克罗斯": {
+      "nicknames": ["托尼老师", "理发师"],
+      "origin": "因其发际线问题被调侃"
+    },
+    "维尔纳": {
+      "nicknames": ["零德罗夫", "快乐前锋"],
+      "origin": "多次错失单刀"
+    },
+    "C罗纳尔多": {
+      "nicknames": ["C罗", "小小罗", "罗纳尔多"],
+      "origin": "葡萄牙球星，与巴西罗纳尔多区分"
+    },
+    "姆巴佩": {
+      "nicknames": ["神龟", "忍者神龟", "姆总监"],
+      "origin": "头像忍者神龟，像总经理一样精明"
+    },
+    "博格巴": {
+      "nicknames": ["波霸", "开心果"],
+      "origin": "发型和性格鲜明"
+    },
+    "坎特": {
+      "nicknames": ["那个不能覆盖地球的人", "坎特覆盖地球"],
+      "origin": "名言"70%的地球被水覆盖，剩下的被坎特覆盖""
+    },
+    "瓦尔迪": {
+      "nicknames": ["励志哥", "瓦尔迪奇迹"],
+      "origin": "从工厂工人到英超冠军"
+    },
+    "马内": {
+      "nicknames": ["马球王", "塞内加尔猎豹"],
+      "origin": "速度快，非洲一哥"
+    }
+  },
+  "funny_quotes": {
+    "兹拉坦语录": {
+      "quotes": [
+        "没有兹拉坦，兹拉坦就是兹拉坦",
+        "如果兹拉坦迟到了，那时间就错了",
+        "兹拉坦是上帝的弟弟"
+      ],
+      "player": "Zlatan Ibrahimovic"
+    },
+    "穆里尼奥语录": {
+      "quotes": [
+        "我是一个特殊的人",
+        "如果我排名第二，那就是个失败",
+        " Parking the bus（摆大巴）"
+      ],
+      "person": "Jose Mourinho"
+    },
+    "克洛普语录": {
+      "quotes": [
+        "Heavy Metal Football（重金属足球）",
+        " The Normal One（正常的一个，对应穆里尼奥特殊的一个）"
+      ],
+      "person": "Jurgen Klopp"
+    }
+  },
+  "memes": {
+    "丁丁不打麻将": {
+      "description": "德布劳内在切尔西没机会，转会后成巨星，传闻是因为不打麻将被卖",
+      "origin": "中国球迷的梗"
+    },
+    "哈宝不开大巴": {
+      "description": "哈里·凯恩的名字Kane谐音中文'开'",
+      "origin": "Billionaire Kane（十亿凯恩）→开大巴"
+    },
+    "马儿的bonjour": {
+      "description": "内马尔在采访中只说了bonjour（你好）",
+      "origin": "Qatar世界杯采访梗"
+    },
+    "萨拉赫洗澡梗": {
+      "description": "萨拉赫接受采访只说'你好'",
+      "origin": "和马儿bonjour类似"
+    },
+    "梅西吃瓜": {
+      "description": "梅西在场上吃瓜表情包",
+      "origin": "一张梅西吃瓜的表情图"
+    },
+    "快乐足球": {
+      "description": "形容前锋错失良机后的乐观",
+      "origin": "维尔纳、斯特林等"
+    },
+    "拉莫斯拖延时间": {
+      "description": "拉莫斯著名的拖延时间技巧",
+      "origin": "各种'战术性'倒地"
+    },
+    "巴神思考人生": {
+      "description": "巴洛特利场上思考状",
+      "origin": "错失单刀后发呆"
+    },
+    "克洛普眼镜": {
+      "description": "克洛普庆祝时眼镜飞出",
+      "origin": "多张经典图片"
+    },
+    "穆里尼奥摆大巴": {
+      "description": "形容防守反击战术",
+      "origin": "穆里尼奥名言"
+    },
+    "C罗直臂任意球": {
+      "description": "C罗标志性的直臂站姿",
+      "origin": "多年不变的罚球动作"
+    },
+    "梅西举手臂": {
+      "description": "梅西进球后双手指天",
+      "origin": "献给祖母"
+    },
+    "格策偶像": {
+      "description": "格策胸前的阿迪达斯logo",
+      "origin": "比李维嘉鼻子在脸上的比例还大"
+    },
+    "诺伊尔门卫": {
+      "description": "诺伊尔经常跑到中场",
+      "origin": "2014世界杯对阿尔及利亚"
+    },
+    "清扬联盟": {
+      "description": "秃子球员联盟",
+      "origin": "诺伊尔、罗本、拉姆、克罗斯等"
+    },
+    "武僧学医": {
+      "description": "佩佩退役后学习理疗",
+      "origin": "从武僧变医僧"
+    },
+    "贝尔巴托夫摊手": {
+      "description": "贝尔巴托夫标志性的摊手动作",
+      "origin": "对队友失误的无奈"
+    },
+    "因扎吉越位线": {
+      "description": "因扎吉总是处于越位边缘",
+      "origin": "但总能进球"
+    },
+    "布冯不老传说": {
+      "description": "布冯40多岁还能高水平比赛",
+      "origin": " longevity传奇"
+    },
+    "皮尔洛优雅": {
+      "description": "皮尔洛踢球像艺术表演",
+      "origin": "睡皮的优雅风格"
+    },
+    "马尔蒂尼忠诚": {
+      "description": "马尔蒂尼一人一城",
+      "origin": "AC米兰终身队长"
+    },
+    "杰拉德滑倒": {
+      "description": "杰拉德对阵切尔西关键滑倒",
+      "origin": "利物浦憾失冠军"
+    },
+    "卡罗尔空门不进": {
+      "description": "卡罗尔错失必进球",
+      "origin": "经典快乐足球瞬间"
+    },
+    "托雷斯快乐足球": {
+      "description": "托雷斯后期屡失良机",
+      "origin": "从金童到快乐男孩"
+    },
+    "萨拉赫爆种": {
+      "description": "萨拉赫2017-18赛季神级表现",
+      "origin": "埃及法老降临英超"
+    },
+    "瓦尔迪奇迹": {
+      "description": "瓦尔迪从业余球员到英超冠军",
+      "origin": "莱斯特城童话"
+    },
+    "阿圭罗丁丁": {
+      "description": "阿圭罗对阵QPR读秒绝杀",
+      "origin": "曼奇的冠军时刻"
+    },
+    "利物浦4-0巴萨": {
+      "description": "利物浦欧冠大逆转巴萨",
+      "origin": "安菲尔德奇迹"
+    },
+    "皇马欧冠三连": {
+      "description": "皇马欧冠三连冠",
+      "origin": "齐达内玄学"
+    }
+  },
+  "sponsor_facts": {
+    "adidas": {
+      "sponsored_teams": ["Real Madrid", "Bayern Munich", "Manchester United", "Arsenal", "Juventus", "AC Milan", "River Plate"],
+      "key_players": ["Messi", "Bellingham", "Vinicius", "Kane", "Grealish", "Pedri", "Gavi"],
+      "fun_fact": "阿迪达斯是拜仁股东（9.1%），创始人阿迪·达斯勒和弟弟鲁道夫分家后分别创立阿迪和彪马"
+    },
+    "nike": {
+      "sponsored_teams": ["Barcelona", "PSG", "Liverpool", "Chelsea", "Inter Milan", "Tottenham", "Galatasaray"],
+      "key_players": ["Cristiano Ronaldo", "Mbappe", "Haaland", "De Bruyne", "Salah", "Son", "Van Dijk", "Brahim Diaz"],
+      "fun_fact": "C罗曾经终身合同，但后来解约；Nike起源于菲尔·奈特卖日本跑鞋"
+    },
+    "puma": {
+      "sponsored_teams": ["Manchester City", "Dortmund", "AC Milan", "Roma", "Lazio", "Valencia", "Newcastle"],
+      "key_players": ["Neymar", "Insigne", "Del Piero"],
+      "fun_fact": "彪马创始人是阿迪达斯创始人的弟弟鲁道夫·达斯勒"
+    },
+    "kappa": {
+      "sponsored_teams": ["Juventus (历史上)", "Real Betis", "Monaco", "Lazio (历史上)"],
+      "fun_fact": "以性感广告和尤文图斯时期著名"
+    },
+    "umbro": {
+      "sponsored_teams": ["West Ham", "Everton"],
+      "fun_fact": "英国本土品牌，曾赞助英格兰队多年"
+    },
+    "new_balance": {
+      "sponsored_teams": ["Liverpool (历史上)", "Porto", "Sevilla"],
+      "fun_fact": "跑步鞋起家，进入足球市场较晚"
+    },
+    "under_armour": {
+      "sponsored_teams": ["Tottenham (历史上)"],
+      "key_players": ["Stephen Curry (篮球跨界)"],
+      "fun_fact": "美国运动品牌，尝试足球市场"
+    },
+    "lotto": {
+      "sponsored_teams": ["Lecce", "Verona", "Udinese"],
+      "fun_fact": "意大利品牌"
+    },
+    "macron": {
+      "sponsored_teams": ["Lazio", "Bologna", "Sampdoria"],
+      "fun_fact": "意大利品牌"
+    },
+    "hummel": {
+      "sponsored_teams": ["Villarreal", "Real Valladolid"],
+      "fun_fact": "丹麦品牌"
+    },
+    "jako": {
+      "sponsored_teams": ["Real Sociedad", "Getafe"],
+      "fun_fact": "德国品牌"
+    },
+    "joma": {
+      "sponsored_teams": ["Granada", "Valladolid"],
+      "fun_fact": "西班牙品牌"
+    }
+  },
+  "world_cup_facts": {
+    "2014": {
+      "theme": "巴西世界杯",
+      "winner": "德国",
+      "golden_ball": "梅西",
+      "golden_boot": "J罗",
+      "memorable_moments": [
+        "巴西1-7德国（米内罗惨案）",
+        "苏亚雷斯咬基耶利尼",
+        "范佩西鱼跃冲顶",
+        "诺伊尔门卫表现"
+      ]
+    },
+    "2018": {
+      "theme": "俄罗斯世界杯",
+      "winner": "法国",
+      "golden_ball": "莫德里奇",
+      "golden_boot": "哈里·凯恩",
+      "memorable_moments": [
+        "德国小组出局",
+        "西班牙对俄罗斯点球大战",
+        "克罗地亚亚军",
+        "姆巴佩一战成名"
+      ]
+    },
+    "2022": {
+      "theme": "卡塔尔世界杯",
+      "winner": "阿根廷",
+      "golden_ball": "梅西",
+      "golden_boot": "姆巴佩",
+      "memorable_moments": [
+        "梅西圆梦",
+        "沙特爆冷击败阿根廷",
+        "日本爆冷击败德国和西班牙",
+        "姆巴佩帽子戏法仍输球"
+      ]
+    }
+  },
+  "cross_domain_references": {
+    "business": {
+      "阿迪达斯vs耐克": "商业竞争延伸到足球场",
+      "卡塔尔财团": "PSG背后的石油钱",
+      "阿布扎比财团": "曼城背后的石油钱",
+      "红牛帝国": "莱比锡、萨尔茨堡",
+      "沙特PIF": "纽卡斯尔背后的沙特主权基金",
+      "城市足球集团": "曼城、赫罗纳、墨尔本城等全球网络",
+      "红牛足球帝国": "莱比锡、萨尔茨堡、纽约红牛、布拉干蒂诺",
+      "可口可乐vs百事": "赞助商竞争",
+      "阿联酋航空": "阿森纳、皇马、巴黎赞助商",
+      "卡塔尔航空": "巴黎、拜仁赞助商"
+    },
+    "entertainment": {
+      "丁丁历险记": "德布劳内昵称来源",
+      "七龙珠": "魔人布欧→哈兰德",
+      "蜡笔小新": "诺伊尔昵称来源",
+      "三国演义": "吕布→伊布（大奉先）",
+      "西游记": "孙悟空→贝尔（大圣）",
+      "马里奥": "巴洛特利（超级马里奥）",
+      "漫威": "超级英雄→坎特（覆盖地球）",
+      "DC漫画": "超人→C罗",
+      "游戏": "CS:GO→清扬联盟（光头）",
+      "Netflix": "足球纪录片众多"
+    },
+    "technology": {
+      "特斯拉": "形容跑动距离（'半个特斯拉'）",
+      "数据分析": "whoscored、opta等专业数据公司",
+      "VAR": "视频助理裁判争议",
+      "半自动越位": "SAOT系统",
+      "球门线技术": "霍克之眼",
+      "GPS背心": "训练数据追踪",
+      "可穿戴设备": "Catapult等",
+      "AI预测": "OptaAI、StatsAI"
+    },
+    "food": {
+      "可口可乐": "梅西移走 bottles事件",
+      "披萨": "因扎吉赛前必吃披萨",
+      "马黛茶": "梅西、梅西南美习惯",
+      "寿司": "贝尔巴托夫爱吃",
+      "炸鱼薯条": "英国足球文化"
+    },
+    "music": {
+      "安菲尔德 rap": "你永远不会独行",
+      "西甲 anthem": "印第安纳琼斯主题曲",
+      "欧冠主题曲": "托尼·布里登冠军联赛",
+      "Football's Coming Home": "英格兰球迷歌",
+      "七国军队歌": "意大利球迷歌",
+      "Moscow": "莫斯科流浪者"
+    },
+    "history": {
+      "冷战": "东西德足球对抗",
+      "南斯拉夫": "红星、游击队传奇",
+      "荷兰飞机场": "克鲁伊夫改革",
+      "萨基革命": "意大利防守反击",
+      "穆里尼奥 Porto": "波尔图奇迹",
+      "希腊神话": "2004欧洲杯冠军",
+      "莱斯特城童话": "2016英超冠军",
+      "诺丁汉森林": "从英冠到欧冠两连冠"
+    },
+    "literature": {
+      "百年孤独": "形容哥伦比亚足球",
+      "老人与海": "梅西坚持",
+      "基督山伯爵": "因扎吉复仇",
+      "战争与和平": "足球如战争"
+    },
+    "science": {
+      "物理学": "香蕉球弧线",
+      "生物学": "体能极限",
+      "心理学": "点球大战心理",
+      "统计学": "xG预期进球",
+      "牛顿定律": "贝克汉姆弧线球"
+    }
+  },
+  "tactical_styles": {
+    "tiki_taka": {
+      "description": "短传控制，巴萨梦三队",
+      "key_teams": ["Barcelona", "Spain 2008-2012", "Pep Guardiola teams"],
+      "strengths": "控球率，耐心",
+      "weaknesses": "缺乏直接性"
+    },
+    "gegenpressing": {
+      "description": "高位逼抢，克洛普重金属足球",
+      "key_teams": ["Liverpool under Klopp", "Dortmund", "Red Bull Salzburg"],
+      "strengths": "快速反击，高强度",
+      "weaknesses": "体能消耗大"
+    },
+    "catenaccio": {
+      "description": "链式防守，意大利式",
+      "key_teams": ["Italy 1960s", "Inter Milan under Herrera", "Mancini's teams"],
+      "strengths": "防守稳固",
+      "weaknesses": "进攻乏力"
+    },
+    "parking_bus": {
+      "description": "摆大巴，全员防守",
+      "key_coach": "Jose Mourinho",
+      "strengths": "难以被进球",
+      "weaknesses": "进攻机会少"
+    },
+    "total_football": {
+      "description": "全攻全守，荷兰阿贾克斯",
+      "key_teams": ["Ajax 1970s", "Netherlands 1974"],
+      "strengths": "位置灵活",
+      "weaknesses": "需要全能球员"
+    },
+    "sarri_ball": {
+      "description": "萨里式快速传控",
+      "key_teams": ["Napoli", "Chelsea"],
+      "strengths": "快速进攻",
+      "weaknesses": "防守薄弱"
+    },
+    "bielsa_ball": {
+      "description": "贝尔萨疯狗式逼抢",
+      "key_teams": ["Leeds United", "Argentina", "Chile"],
+      "strengths": "高强度压迫",
+      "weaknesses": "体能要求极高"
+    }
+  },
+  "manager_quotes": {
+    "jose_mourinho": {
+      "quotes": [
+        "我是一个特殊的人",
+        "如果我排名第二，那就是个失败",
+        "我们 parked the bus（摆大巴）",
+        "请不要让我的名声破坏比赛",
+        "我有欧冠奖杯，欧足联可以借去拍照"
+      ],
+      "style": "狂人语录，心理战"
+    },
+    "jurgen_klopp": {
+      "quotes": [
+        "重金属足球",
+        "The Normal One（正常的一个）",
+        "诺维奇进球时我感觉很棒"
+      ],
+      "style": "真诚幽默，充满激情"
+    },
+    "pep_guardiola": {
+      "quotes": [
+        "我有一辆法拉利但我不会开",
+        "我羡慕死敌的踢法",
+        "有时候必须像傻瓜一样相信"
+      ],
+      "style": "完美主义，细腻"
+    },
+    "carlo_ancelotti": {
+      "quotes": [
+        "我很冷静",
+        "我不需要改变什么",
+        "咖啡先生"
+      ],
+      "style": "淡定从容"
+    },
+    "diego_simeone": {
+      "quotes": [
+        "我们是一群战士",
+        "激情就是一切"
+      ],
+      "style": "铁血激情"
+    },
+    "zinedine_zidane": {
+      "quotes": [
+        "我不解释，我只赢球",
+        "运气也是实力的一部分"
+      ],
+      "style": "神秘玄学"
+    }
+  },
+  "stadium_facts": {
+    "camp_nou": {
+      "name": "诺坎普",
+      "capacity": "99354",
+      "team": "Barcelona",
+      "fact": "欧洲最大球场之一"
+    },
+    "santiago_bernabeu": {
+      "name": "伯纳乌",
+      "capacity": "81044",
+      "team": "Real Madrid",
+      "fact": "皇马主场，正在进行翻新"
+    },
+    "old_trafford": {
+      "name": "老特拉福德",
+      "capacity": "74310",
+      "team": "Manchester United",
+      "fact": "梦剧场，弗格森传奇之地"
+    },
+    "anfield": {
+      "name": "安菲尔德",
+      "capacity": "61314",
+      "team": "Liverpool",
+      "fact": "你永远不会独行"
+    },
+    "etihad": {
+      "name": "伊蒂哈德",
+      "capacity": "55097",
+      "team": "Manchester City",
+      "fact": "阿布扎比财团投资"
+    },
+    "wembley": {
+      "name": "温布利",
+      "capacity": "90000",
+      "team": "England",
+      "fact": "英格兰国家队主场，杯赛决赛地"
+    },
+    "signal_iduna_park": {
+      "name": "威斯特法伦",
+      "capacity": "81365",
+      "team": "Borussia Dortmund",
+      "fact": "欧洲最恐怖主场氛围"
+    },
+    "san_siro": {
+      "name": "圣西罗",
+      "capacity": "80018",
+      "teams": ["AC Milan", "Inter Milan"],
+      "fact": "共用球场，米兰德比"
+    }
+  },
+  "derbies": {
+    "el_clasico": {
+      "teams": ["Real Madrid", "Barcelona"],
+      "description": "国家德比，西班牙足球巅峰对决"
+    },
+    "manchester_derby": {
+      "teams": ["Manchester United", "Manchester City"],
+      "description": "曼彻斯特德比，红蓝之争"
+    },
+    "north_london_derby": {
+      "teams": ["Arsenal", "Tottenham"],
+      "description": "北伦敦德比，百年世仇"
+    },
+    "merseyside_derby": {
+      "teams": ["Liverpool", "Everton"],
+      "description": "默西塞德德比，同城兄弟"
+    },
+    "der_du_klassiker": {
+      "teams": ["Bayern Munich", "Borussia Dortmund"],
+      "description": "德国国家德比"
+    },
+    "derby_della_madonnina": {
+      "teams": ["Inter Milan", "AC Milan"],
+      "description": "米兰德比"
+    },
+    "old_firm": {
+      "teams": ["Celtic", "Rangers"],
+      "description": "苏格兰老字号德比，宗教对立"
+    }
+  },
+  "records": {
+    "most_champions_league": {
+      "record": "7次",
+      "holder": "Real Madrid"
+    },
+    "most_ballon_dor": {
+      "record": "8次",
+      "holder": "Lionel Messi"
+    },
+    "most_world_cup": {
+      "record": "5次",
+      "holder": "Brazil"
+    },
+    "most_international_goals": {
+      "record": "128球",
+      "holder": "Cristiano Ronaldo"
+    },
+    "fastest_hat_trick": {
+      "record": "2分56秒",
+      "holder": "Sadio Mane (2015)",
+      "match": "Aston Villa vs Southampton"
+    },
+    "longest_unbeaten": {
+      "record": "49场",
+      "holder": "Arsenal (2003-04)",
+      "note": "The Invincibles"
+    },
+    "most_goals_in_a_season": {
+      "record": "73球",
+      "holder": "Lionel Messi (2011-12)",
+      "club": "Barcelona"
+    },
+    "most_assists_in_a_season": {
+      "record": "20次",
+      "holder": "Thierry Henry (2002-03)",
+      "club": "Arsenal"
+    }
+  }
+}
